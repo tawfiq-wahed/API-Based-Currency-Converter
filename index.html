@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <div class="container">
+        <h2>Currency Converter</h2>
+        <form>
+            <div class="ammout">
+                <p>Enter Ammount</p>
+                <input value="" type="text" placeholder="Enter Your Ammount">
+            </div>
+            <div class="dropdown">
+                <div class="From">
+                    <p>From</p>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/US/shiny/64.png">
+
+                    <select name="From">  
+                     <option value="USD" selected>USD</option>
+                     <option value="BDT">BDT</option>
+                    </select>
+                </div>
+                </div>
+              <i class="fa-solid fa-right-left"></i>
+                  <div class="To">
+                    <p>To</p>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/BD/shiny/64.png">
+
+                    <select name="To">
+                     <option value="USD">USD</option>
+                     <option value="BDT" selected >BDT</option>
+                    </select>
+                </div>
+                </div>
+            </div>
+            <div class="msg">1USD=120BDT</div>
+            <button>
+                Get Exchange Rate
+            </button>
+        </form>
+    </div>
+    <script src="country.js"></script>
+    <script src="app.js"></script>
+    
+</body>
+</html>
